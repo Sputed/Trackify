@@ -10,7 +10,12 @@
   <div class="player">
     <div class="header-row">
       <div class="brand">Trackify</div>
-      <button class="text-btn" id="reset-btn" title="Restore default playlist">Reset</button>
+      <div class="header-actions">
+        <button class="text-btn" id="export-btn" title="Export playlist as JSON">Export</button>
+        <button class="text-btn" id="import-btn" title="Import playlist from JSON">Import</button>
+        <input type="file" id="import-file" accept=".json" hidden />
+        <button class="text-btn" id="reset-btn" title="Restore default playlist">Reset</button>
+      </div>
     </div>
 
     <div class="now-playing">
@@ -39,6 +44,11 @@
       <button class="text-btn" id="mute-btn" title="Mute (M)">Vol</button>
       <input type="range" id="volume-bar" min="0" max="100" value="80" step="1" />
       <span id="volume-value">80%</span>
+    </div>
+
+    <div class="extra-controls">
+      <button class="secondary small-btn" id="speed-btn" title="Playback Speed">Speed: 1x</button>
+      <button class="secondary small-btn toggle" id="timer-btn" title="Sleep Timer">Sleep: Off</button>
     </div>
 
     <form class="add-form" id="add-form">
