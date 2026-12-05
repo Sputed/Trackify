@@ -8,15 +8,24 @@
 </head>
 <body>
   <div class="player">
-    <div class="brand">Trackify</div>
-    <div class="title" id="track-title">Loading...</div>
-    <div class="artist" id="track-artist">YouTube Music</div>
+    <div class="header-row">
+      <div class="brand">Trackify</div>
+      <button class="text-btn" id="reset-btn" title="Restore default playlist">Reset</button>
+    </div>
+
+    <div class="now-playing">
+      <img id="cover-art" src="" alt="Album Art" />
+      <div class="track-meta">
+        <div class="title" id="track-title">Loading...</div>
+        <div class="artist" id="track-artist">YouTube Music</div>
+      </div>
+    </div>
 
     <div class="controls">
       <button class="secondary toggle" id="shuffle-btn" title="Shuffle">Shuffle</button>
-      <button class="secondary" id="prev-btn">Prev</button>
-      <button id="play-btn">Play</button>
-      <button class="secondary" id="next-btn">Next</button>
+      <button class="secondary" id="prev-btn" title="Previous">Prev</button>
+      <button id="play-btn" title="Play / Pause (Space)">Play</button>
+      <button class="secondary" id="next-btn" title="Next">Next</button>
       <button class="secondary toggle" id="repeat-btn" title="Repeat">Repeat: Off</button>
     </div>
 
@@ -27,9 +36,25 @@
     </div>
 
     <div class="slider-row volume-row">
-      <span>Vol</span>
+      <button class="text-btn" id="mute-btn" title="Mute (M)">Vol</button>
       <input type="range" id="volume-bar" min="0" max="100" value="80" step="1" />
       <span id="volume-value">80%</span>
+    </div>
+
+    <form class="add-form" id="add-form">
+      <input
+        type="text"
+        id="url-input"
+        placeholder="Paste YouTube / YT Music URL or Video ID..."
+        required
+      />
+      <button type="submit" id="add-btn">Add</button>
+    </form>
+    <div class="status-msg" id="status-msg"></div>
+
+    <div class="playlist-header">
+      <span>Queue (<span id="track-count">0</span>)</span>
+      <input type="text" id="search-input" placeholder="Filter songs..." />
     </div>
 
     <div class="playlist" id="playlist"></div>
