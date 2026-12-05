@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trackify</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="player">
+    <div class="brand">Trackify</div>
+    <div class="title" id="track-title">Loading...</div>
+    <div class="artist" id="track-artist">YouTube Music</div>
+
+    <div class="controls">
+      <button class="secondary toggle" id="shuffle-btn" title="Shuffle">Shuffle</button>
+      <button class="secondary" id="prev-btn">Prev</button>
+      <button id="play-btn">Play</button>
+      <button class="secondary" id="next-btn">Next</button>
+      <button class="secondary toggle" id="repeat-btn" title="Repeat">Repeat: Off</button>
+    </div>
+
+    <div class="slider-row">
+      <span id="current-time">0:00</span>
+      <input type="range" id="seek-bar" min="0" max="100" value="0" step="1" />
+      <span id="duration">0:00</span>
+    </div>
+
+    <div class="slider-row volume-row">
+      <span>Vol</span>
+      <input type="range" id="volume-bar" min="0" max="100" value="80" step="1" />
+      <span id="volume-value">80%</span>
+    </div>
+
+    <div class="playlist" id="playlist"></div>
+  </div>
+
+  <div id="yt-player-wrap">
+    <div id="yt-player"></div>
+  </div>
+
+  <script src="https://youtube.com"></script>
+  <script src="app.js"></script>
+</body>
+</html>
